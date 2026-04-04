@@ -9,24 +9,6 @@ Our mission: deliver secure, scalable, and responsible AI tools that help teams 
 
 ---
 
-## Table of Contents
-- [Overview](#overview)
-- [Public-Facing Summary](#public-facing-summary)
-- [Business & Product Areas](#business--product-areas)
-- [Architecture (high level)](#architecture-high-level)
-- [Recommended Technology Stack](#recommended-technology-stack)
-- [Quickstart — Local Development](#quickstart--local-development)
-- [Deployment](#deployment)
-- [Security & Privacy](#security--privacy)
-- [Contributing (internal guidance)](#contributing-internal-guidance)
-- [Roadmap](#roadmap)
-- [Public Resources](#public-resources)
-- [Logo & Design Guidelines](#logo--design-guidelines)
-- [License](#license)
-- [Maintainer TODOs](#maintainer-todos)
-
----
-
 ## Overview
 Omigant delivers a suite of web products, admin tools, and specialized AI services. The platform is designed to be modular and privacy-conscious, enabling teams to manage systems, monitor signals, and deploy AI models with reproducible workflows.
 
