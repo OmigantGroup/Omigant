@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="[assets/logo.png](https://omigant.net/logo.png)" alt="Omigant Logo" width="240" />
+  <img src="https://omigant.net/logo.png" alt="Omigant Logo" width="240" />
 </p>
 
 # Omigant
