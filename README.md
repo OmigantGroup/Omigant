@@ -4,37 +4,60 @@
 
 # Omigant
 
-**Omigant** ist eine modulare Unternehmensplattform, die Web-Präsenz, Verwaltungs-Tools und KI-gestützte Dienste verbindet.  
-Unsere Vision: sichere, skalierbare und verantwortungsbewusste KI-Lösungen bereitzustellen, die Teams befähigen, Entscheidungen besser und schneller zu treffen.
+**Omigant** is a modular enterprise platform that unifies public web presence, administrative tooling, and AI-powered services.  
+Our mission: deliver secure, scalable, and responsible AI tools that help teams make better, faster decisions.
 
 ---
 
-## Kurzübersicht
-- **Was:** Eine Plattform aus Web-Produkten, Administrations-Tools und spezialisierten KI-Diensten.  
-- **Ziel:** Unternehmen und Teams mit skalierbaren Tools für Management, Monitoring und KI-Entscheidungen zu unterstützen.  
-- **Public Website:** https://omigant.net — hier findest du die Unternehmens-Landing-Pages, Ansprechpartner und öffentliches Material.
+## Table of Contents
+- [Overview](#overview)
+- [Public-Facing Summary](#public-facing-summary)
+- [Business & Product Areas](#business--product-areas)
+- [Architecture (high level)](#architecture-high-level)
+- [Recommended Technology Stack](#recommended-technology-stack)
+- [Quickstart — Local Development](#quickstart--local-development)
+- [Deployment](#deployment)
+- [Security & Privacy](#security--privacy)
+- [Contributing (internal guidance)](#contributing-internal-guidance)
+- [Roadmap](#roadmap)
+- [Public Resources](#public-resources)
+- [Logo & Design Guidelines](#logo--design-guidelines)
+- [License](#license)
+- [Maintainer TODOs](#maintainer-todos)
 
 ---
 
-## Unsere Schwerpunkte (öffentliche Beschreibung)
-> Hinweis: Aus Gründen der Vertraulichkeit sind interne Projektnamen bewusst ausgelassen. Die folgenden Kategorien beschreiben die Geschäftsbereiche und Produktkategorien allgemein.
+## Overview
+Omigant delivers a suite of web products, admin tools, and specialized AI services. The platform is designed to be modular and privacy-conscious, enabling teams to manage systems, monitor signals, and deploy AI models with reproducible workflows.
 
-1. **Öffentliche Web-Präsenz**  
-   Marketing- und Dokumentationsseite für Kunden, Partner und Bewerber. Enthält Unternehmensinformation, Presse-Material und Kontaktkanäle.
-
-2. **Admin & Operations**  
-   Interne Verwaltungsoberflächen für Nutzer- und Systemverwaltung, Rechte- und Rollenmanagement sowie Betriebs- und Monitoring-Funktionen.
-
-3. **APIs & Integrationen**  
-   Sichere API-Schicht zur Integration interner Services, Datenquellen und externer Partner.
-
-4. **KI-Dienste**  
-   Spezialisierte Module zur Unterstützung operativer Entscheidungen (z. B. Monitoring/Signal-Erkennung, Modell-Inferenz, Backtesting und sichere Ausführung von Aktionen in angebundenen Systemen).
-
-5. **Data & Model Infrastructure**  
-   Datenhaltung, Modell-Versionierung, Modell-Tests, Model Registry und Deploy-Pipelines für reproduzierbare ML-Workflows.
+**Public website:** https://omigant.net — the official company site with contact information, marketing materials, and public resources.
 
 ---
 
-## Architektur — High Level
-Eine typische, vereinfachte Architektur-Übersicht sieht so aus:
+## Public-Facing Summary
+This repository contains the official, public-facing description of Omigant. It is intentionally high-level and suitable for customers, partners, and new contributors. Internal project names, private architecture details, and sensitive operational data are intentionally omitted.
+
+---
+
+## Business & Product Areas
+Below are the public categories of capabilities Omigant provides (no internal project names are disclosed here):
+
+- **Public Website & Marketing**  
+  Company site, docs, press materials, and applicant-facing content.
+
+- **Administration & Operations**  
+  Internal admin interfaces for user management, role-based access control, and operational dashboards.
+
+- **APIs & Integrations**  
+  Secure API layer and connectors for internal services and partner integrations.
+
+- **AI Services**  
+  Specialized AI modules for signal detection, operational monitoring, analytics, model inference, and—where applicable—safe execution of actions through controlled connectors.
+
+- **Data & Model Infrastructure**  
+  Storage, model versioning, CI/CD for models, and reproducible experimentation tooling.
+
+---
+
+## Architecture — High Level
+A simplified, public-friendly architecture diagram:
